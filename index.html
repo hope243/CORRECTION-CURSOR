@@ -1,0 +1,53 @@
+<!-- PricingCard Component -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Carte de tarification réutilisable</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="pricing-card" data-title="Forfait de base" data-price="9,99 $/mois" data-features='["1 Go de stockage","Assistance de base","Toutes les fonctionnalités principales"]' data-btn="Démarrer l'essai">
+  <h2 class="pricing-title">Forfait de base</h2>
+  <p class="pricing-price">9,99 $/mois</p>
+  <ul class="pricing-features">
+    <li>1 Go de stockage</li>
+    <li>Assistance de base</li>
+    <li>Toutes les fonctionnalités principales</li>
+  </ul>
+  <button class="pricing-btn">Démarrer l'essai</button>
+</div>
+
+<!-- Script pour rendre la carte dynamique et réutilisable -->
+<script>
+  document.querySelectorAll('.pricing-card').forEach(card => {
+    const title = card.getAttribute('data-title');
+    const price = card.getAttribute('data-price');
+    const features = JSON.parse(card.getAttribute('data-features'));
+    const btn = card.getAttribute('data-btn');
+
+    card.querySelector('.pricing-title').textContent = title;
+    card.querySelector('.pricing-price').textContent = price;
+
+    const ul = card.querySelector('.pricing-features');
+    ul.innerHTML = '';
+    features.forEach(f => {
+      const li = document.createElement('li');
+      li.textContent = f;
+      ul.appendChild(li);
+    });
+
+    card.querySelector('.pricing-btn').textContent = btn;
+  });
+</script>
+
+</body>
+</html>
+
+
+
+
+</body>
+</html>

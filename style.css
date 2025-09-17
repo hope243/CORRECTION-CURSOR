@@ -1,0 +1,42 @@
+  <style>
+    .pricing-card {
+      width: 300px;
+      margin: auto;
+      background-color: #fff;
+      box-shadow: 0 0 10px #ccc;
+      padding: 20px;
+      text-align: left;
+      border-radius: 8px;
+    }
+    .pricing-title {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .pricing-price {
+      font-size: 18px;
+      color: green;
+      margin-bottom: 15px;
+    }
+    .pricing-features {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 15px;
+    }
+    .pricing-features li {
+      padding: 4px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .pricing-btn {
+      background: blue;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      margin-top: 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .pricing-btn:hover {
+      background: darkblue;
+    }
+  </style>
